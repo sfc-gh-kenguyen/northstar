@@ -37,18 +37,24 @@ def _render_workshop_guide(
     *,
     key_prefix: str,
     event_name: str | None = None,
+    show_guide: bool = True,
 ) -> None:
-    """Guide link (and optional lab resources) for one workshop on the event checklist."""
-    workshop_row = _workshop_row(workshop)
-    st.markdown(f"**{workshop}**")
-    if workshop_row and (workshop_row.get("guide_url") or "").strip():
-        external_link_button(
-            workshop_row.get("guide_label") or "View Guide",
-            workshop_row["guide_url"],
-            key=f"{key_prefix}_guide",
-        )
-    else:
-        st.info("Guide link coming soon.", icon="🔜")
+    """Guide link (and optional lab resources) for one workshop on the event checklist.
+
+    With ``show_guide=False`` the workshop title and guide button are hidden; lab
+    resources still render.
+    """
+    if show_guide:
+        workshop_row = _workshop_row(workshop)
+        st.markdown(f"**{workshop}**")
+        if workshop_row and (workshop_row.get("guide_url") or "").strip():
+            external_link_button(
+                workshop_row.get("guide_label") or "View Guide",
+                workshop_row["guide_url"],
+                key=f"{key_prefix}_guide",
+            )
+        else:
+            st.info("Guide link coming soon.", icon="🔜")
     render_lab_resources_for_workshop(
         workshop,
         key_prefix=key_prefix,
@@ -90,6 +96,7 @@ def resolve_event_config(event_name: str) -> dict[str, Any]:
             "intro": hub.get("intro") or _DEFAULT_INTRO,
             "hide_trial_warning": bool(hub.get("hide_trial_warning")),
             "trial_note": hub.get("trial_note") or "",
+            "hide_workshop_guide": bool(hub.get("hide_workshop_guide")),
             "workshops": workshops,
             "trial_events": _trial_event_names(hub),
         }
@@ -166,6 +173,7 @@ def render_event_checklist(event_name: str) -> None:
             workshops[0],
             key_prefix="event_lab_0",
             event_name=cfg["event_name"],
+            show_guide=not cfg.get("hide_workshop_guide"),
         )
     else:
         st.markdown("Complete the guides for this event (prerequisites first, then the main lab):")
@@ -174,6 +182,7 @@ def render_event_checklist(event_name: str) -> None:
                 workshop,
                 key_prefix=f"event_lab_{i}",
                 event_name=cfg["event_name"],
+                show_guide=not cfg.get("hide_workshop_guide"),
             )
 
     st.divider()

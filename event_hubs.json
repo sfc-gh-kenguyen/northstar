@@ -34,6 +34,7 @@
     "workshop": "Data Ingestion, Transformation, and Delivery with Snowflake CoCo",
     "intro": "Follow the steps below in order. Use the same email for trial signup and the auto-grader.",
     "hide_trial_warning": true,
+    "hide_workshop_guide": true,
     "trial_note": "The trial signup link will be active on 11/30."
   }
 ]

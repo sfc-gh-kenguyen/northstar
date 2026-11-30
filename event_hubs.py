@@ -181,6 +181,10 @@ def load_event_hub_configs() -> list[dict[str, Any]]:
             hide_warning_raw
         ).strip().lower() in ("true", "1", "yes")
         trial_note = _first_str(row, ("trial_note", "Trial note")) or ""
+        hide_guide_raw = row.get("hide_workshop_guide")
+        hide_workshop_guide = hide_guide_raw is True or str(
+            hide_guide_raw
+        ).strip().lower() in ("true", "1", "yes")
         out.append(
             {
                 "event_name": event_name,
@@ -196,6 +200,7 @@ def load_event_hub_configs() -> list[dict[str, Any]]:
                 "intro": intro,
                 "hide_trial_warning": hide_trial_warning,
                 "trial_note": trial_note,
+                "hide_workshop_guide": hide_workshop_guide,
             }
         )
     return out

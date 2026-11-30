@@ -301,6 +301,7 @@ def test_load_event_hub_configs_trial_warning_and_note(monkeypatch) -> None:
                 "event_name": "RBC (12/1/2026)",
                 "workshop": "Lab A",
                 "hide_trial_warning": True,
+                "hide_workshop_guide": True,
                 "trial_note": "The trial signup link will be active on 11/30.",
             },
             {"event_name": "Other (12/2/2026)", "workshop": "Lab B"},
@@ -312,3 +313,5 @@ def test_load_event_hub_configs_trial_warning_and_note(monkeypatch) -> None:
     assert rows[0]["trial_note"] == "The trial signup link will be active on 11/30."
     assert rows[1]["hide_trial_warning"] is False
     assert rows[1]["trial_note"] == ""
+    assert rows[0]["hide_workshop_guide"] is True
+    assert rows[1]["hide_workshop_guide"] is False
