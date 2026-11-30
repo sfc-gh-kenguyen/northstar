@@ -101,6 +101,66 @@ def _workshops_from_value(raw: Any) -> list[str]:
     return [text]
 
 
+def _event_record_from_row(r: dict[str, Any]) -> dict[str, Any]:
+    archived_raw = r.get("Archived", False)
+    archived = archived_raw is True or str(archived_raw).lower() in ("true", "1", "yes")
+    return {
+        "final_url": r.get("Final URL") or None,
+        "workshops": _workshops_from_value(
+            _first_header_str(
+                r,
+                (
+                    "Workshop",
+                    "Workshops",
+                    "workshop",
+                    "workshops",
+                    "Workshop name",
+                    "workshop name",
+                    "Lab",
+                    "Lab name",
+                    "Labs",
+                    "Course",
+                    "Course name",
+                ),
+            )
+        ),
+        "badges": _workshops_from_value(_badge_names_str(r)),
+        "badges_issued": _parse_badges_issued(r.get("Badges issued")),
+        "archived": archived,
+        "event_date": _first_header_str(
+            r,
+            ("Event Date", "event_date", "Event date"),
+        ),
+        "issued_date": _first_header_str(
+            r,
+            (
+                "Issued Date",
+                "Issued date",
+                "issued_date",
+                "Date Issued",
+                "date_issued",
+                "IssuedDate",
+            ),
+        ),
+        "sheet_event_name": "",
+    }
+
+
+def _unique_event_key(name: str, rec: dict[str, Any], used: set[str], index: int) -> str:
+    """Dropdown / lookup key when multiple sheet rows share the same Event Name."""
+    workshops = rec.get("workshops")
+    suffix = ""
+    if isinstance(workshops, list) and workshops:
+        suffix = str(workshops[0]).strip()
+    candidate = f"{name} — {suffix}" if suffix else f"{name} ({index + 1})"
+    if candidate not in used:
+        return candidate
+    extra = 2
+    while f"{candidate} ({extra})" in used:
+        extra += 1
+    return f"{candidate} ({extra})"
+
+
 def load_event_records() -> dict[str, dict[str, Any]]:
     """Read events from events.json.
 
@@ -113,11 +173,15 @@ def load_event_records() -> dict[str, dict[str, Any]]:
       - ``archived``: bool — True if row came from the archive tab only (see Apps Script merge)
       - ``event_date``: str | None — optional, from sheet "Event Date"
       - ``issued_date``: str | None — optional, from sheet "Issued Date"
+      - ``sheet_event_name``: str — Events sheet **Event Name** (may be shared by parallel labs)
+
+    Duplicate **Event Name** rows (two labs, same city/date) stay as separate entries.
+    The dropdown key is ``Event Name — first workshop`` so both trial URLs remain selectable.
     """
     try:
         data = json.loads(read_repo_json("events.json"))
         expedition_token = current_token(load_tokens())
-        out: dict[str, dict[str, Any]] = {}
+        parsed: list[tuple[str, dict[str, Any]]] = []
         for r in data:
             name = r.get("Event Name")
             if not name:
@@ -125,47 +189,29 @@ def load_event_records() -> dict[str, dict[str, Any]]:
             name = str(name).strip()
             if not name:
                 continue
-            archived_raw = r.get("Archived", False)
-            archived = archived_raw is True or str(archived_raw).lower() in ("true", "1", "yes")
-            out[name] = {
-                "final_url": rotate_url(r.get("Final URL") or None, expedition_token),
-                "workshops": _workshops_from_value(
-                    _first_header_str(
-                        r,
-                        (
-                            "Workshop",
-                            "Workshops",
-                            "workshop",
-                            "workshops",
-                            "Workshop name",
-                            "workshop name",
-                            "Lab",
-                            "Lab name",
-                            "Labs",
-                            "Course",
-                            "Course name",
-                        ),
-                    )
-                ),
-                "badges": _workshops_from_value(_badge_names_str(r)),
-                "badges_issued": _parse_badges_issued(r.get("Badges issued")),
-                "archived": archived,
-                "event_date": _first_header_str(
-                    r,
-                    ("Event Date", "event_date", "Event date"),
-                ),
-                "issued_date": _first_header_str(
-                    r,
-                    (
-                        "Issued Date",
-                        "Issued date",
-                        "issued_date",
-                        "Date Issued",
-                        "date_issued",
-                        "IssuedDate",
-                    ),
-                ),
-            }
+            rec = _event_record_from_row(r)
+            rec["final_url"] = rotate_url(rec["final_url"], expedition_token)
+            rec["sheet_event_name"] = name
+            parsed.append((name, rec))
+
+        counts: dict[str, int] = {}
+        for name, _rec in parsed:
+            counts[name] = counts.get(name, 0) + 1
+
+        out: dict[str, dict[str, Any]] = {}
+        used: set[str] = set()
+        dup_index: dict[str, int] = {}
+        for name, rec in parsed:
+            if counts[name] == 1:
+                key = name
+            else:
+                dup_index[name] = dup_index.get(name, 0)
+                key = _unique_event_key(name, rec, used, dup_index[name])
+                dup_index[name] += 1
+            if key in used:
+                key = _unique_event_key(name, rec, used, dup_index.get(name, 0))
+            used.add(key)
+            out[key] = rec
         return out
     except (json.JSONDecodeError, KeyError, TypeError):
         st.warning("Could not load events — check events.json for formatting errors.", icon="⚠️")

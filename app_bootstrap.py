@@ -52,3 +52,10 @@ def init_app() -> None:
                 name = unquote_plus(val)
                 if name in events:
                     st.session_state.selected_event = name
+                else:
+                    from events import load_event_records
+
+                    for key, rec in load_event_records().items():
+                        if rec.get("sheet_event_name") == name and key in events:
+                            st.session_state.selected_event = key
+                            break
