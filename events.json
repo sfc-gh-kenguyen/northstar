@@ -1,41 +1,5 @@
 [
   {
-    "Event Name": "Toronto (12/8/2026)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-toronto-1208&t=f0bb312f06eb69aca5bcc1dfbf05deea367fbb081c670fedfc965e3fac0a9607",
-    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
-    "Archived": false
-  },
-  {
-    "Event Name": "Chicago (12/9/2026)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-chicago-1209&t=63005df85b55204c223c76643b8cd1f59b4f5de7d149a228a7034f16a74eb3fe",
-    "Workshop": "From Messy Data to Instant Answers with Snowflake CoCo and CoWork",
-    "Archived": false
-  },
-  {
-    "Event Name": "Helsinki (12/9/2026)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=eu-central-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-helsinki-1209&t=63005df85b55204c223c76643b8cd1f59b4f5de7d149a228a7034f16a74eb3fe",
-    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
-    "Archived": false
-  },
-  {
-    "Event Name": "Hamilton (12/9/2026)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=hamilton-1209&t=8ec67d9f6a604a18e8603e748ebce5869f759e52c1a27b7233ab31377cf7cd08",
-    "Workshop": "Data Ingestion, Transformation, and Delivery with Snowflake CoCo",
-    "Archived": false
-  },
-  {
-    "Event Name": "Montreal (12/10/2026)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-montreal-1210&t=6b1da28db352725a812e00b24d8729203b6b0ffeff8bc9384675a936a5e7f95a",
-    "Workshop": "From Messy Data to Instant Answers with Snowflake CoCo and CoWork",
-    "Archived": false
-  },
-  {
-    "Event Name": "Bhubaneswar (12/12/2026)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-bhubaneswar-1212&t=a6273500d73584caa259606cdb62872fcf81d26f24445193453e9487463e689d",
-    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
-    "Archived": false
-  },
-  {
     "Event Name": "Pune (12/16/2026)",
     "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=pune-1216&t=faf61123c67f01373850704159e24a657c35223ee377b37b8c69898478d97a98",
     "Workshop": "CoCo Foundations: Getting Started with CoCo",
@@ -54,20 +18,20 @@
     "Archived": false
   },
   {
+    "Event Name": "Bhubaneswar (12/19/2026)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-bhubaneswar-1219&t=22a8650f8274dd3a663af647c02de4bd74c6094a948317052783e5c70b3002e8",
+    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": false
+  },
+  {
     "Event Name": "Tokyo (12/23/2026)",
     "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-tokyo-1223&t=153c2354968a398ecaddf59c6933c09b0c68b29580a25ff17a223078a7cfcef5",
     "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
     "Archived": false
   },
   {
-    "Event Name": "Mumbai (1/9/2027)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-mumbai-0109&t=9988e5392763e3e76cd98e137890ba711011277e6e876e93c421b521c42dd5cf",
-    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
-    "Archived": false
-  },
-  {
-    "Event Name": "Jaipur (1/9/2027)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-jaipur-0109&t=9988e5392763e3e76cd98e137890ba711011277e6e876e93c421b521c42dd5cf",
+    "Event Name": "Nagpur (1/9/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-nagpur-0109&t=0b50e647fb7fc20c1550fb36d8667bd8736f76580fcd2b052795aef82a838a87",
     "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
     "Archived": false
   },
@@ -84,8 +48,50 @@
     "Archived": false
   },
   {
-    "Event Name": "Nagpur (1/16/2027)",
-    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-nagpur-0116&t=ecead67ae835e96394d00b976884b75f1e73b7a4cb89407f43d0ffe7910c7dd8",
+    "Event Name": "Cincinnati (1/14/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-cincinnati-0114&t=1a28715bc60bf9b1dba4670401b3b5307ace33a96a3c583816a89f398232e0e8",
+    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": false
+  },
+  {
+    "Event Name": "Mumbai (1/16/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-mumbai-0116&t=4ffb963f1415dfe54d0d3105fa1a0a32bbd8567d6738bd12e23868c709ac335b",
+    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": false
+  },
+  {
+    "Event Name": "Jaipur (1/16/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-jaipur-0116&t=4ffb963f1415dfe54d0d3105fa1a0a32bbd8567d6738bd12e23868c709ac335b",
+    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": false
+  },
+  {
+    "Event Name": "Swiss German (1/19/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=eu-central-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-swissgerman-0119&t=8fd86281ea7ded746a1d121dea8f98f382e4ed3588bcb2b03d6e972cbc47b0c5",
+    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": false
+  },
+  {
+    "Event Name": "London (1/20/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=eu-central-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-london-0120&t=2d5784fe2cf394e77a9a2ddc67eb933271d4ab93ee5369ac67714b90a26ce85f",
+    "Workshop": "From Messy Data to Instant Answers with Snowflake CoCo and CoWork",
+    "Archived": false
+  },
+  {
+    "Event Name": "Berlin (1/20/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=eu-central-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-berlin-0120&t=2d5784fe2cf394e77a9a2ddc67eb933271d4ab93ee5369ac67714b90a26ce85f",
+    "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": false
+  },
+  {
+    "Event Name": "Amsterdam (1/21/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=eu-central-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-amsterdam-0121&t=64dc290d9b26914c2ebca43d1882d59561be558ca775e8e6c3a4714a463c26ff",
+    "Workshop": "From Messy Data to Instant Answers with Snowflake CoCo and CoWork",
+    "Archived": false
+  },
+  {
+    "Event Name": "Barcelona (1/21/2027)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=eu-central-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-barcelona-0121&t=64dc290d9b26914c2ebca43d1882d59561be558ca775e8e6c3a4714a463c26ff",
     "Workshop": "Build an AI-Ready Data Foundation with Snowflake",
     "Archived": false
   },
@@ -942,9 +948,9 @@
   {
     "Event Name": "Nashville (11/18/2026)",
     "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-nashville-1118&t=f6085a683d1976c5cd862f78e080fb40b7e2833105b42c0eff21317d84bdf20b",
-    "Badges issued": false,
+    "Badges issued": true,
     "Event Date": "2026-11-18",
-    "Issued Date": null,
+    "Issued Date": "2026-12-10",
     "Badge": "Build an AI-Ready Data Foundation with Snowflake",
     "Archived": true
   },
@@ -1032,27 +1038,27 @@
   {
     "Event Name": "Bangkok - Zero to Agents (11/25/2026)",
     "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=bangkok-zero-to-agents-1125&t=6d5dbb3623ad74c2d495892b89e1073b8eff16c09687cc0edba1fb1e64e0060a",
-    "Badges issued": false,
+    "Badges issued": true,
     "Event Date": "2026-11-25",
-    "Issued Date": null,
+    "Issued Date": "2026-12-10",
     "Badge": "From Zero to Agents: Building End-to-End Data Pipeline for an AI Agent",
     "Archived": true
   },
   {
     "Event Name": "Bangkok - CoCo Foundations (11/25/2026)",
     "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=bangkok-coco-foundations-1125&t=da87cc95249587fcc92c9fa85c417ff5a4f8182b33a4d782c71ad0ba502d0e41",
-    "Badges issued": false,
+    "Badges issued": true,
     "Event Date": "2026-11-25",
-    "Issued Date": null,
+    "Issued Date": "2026-12-10",
     "Badge": "CoCo Foundations: Getting Started with CoCo",
     "Archived": true
   },
   {
     "Event Name": "Calgary (11/25/2026)",
     "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-calgary-1125&t=f8bf61d483b67242ed46c0ac0d0673fe3f45d67077231bd562cbdb8464938d1e",
-    "Badges issued": false,
+    "Badges issued": true,
     "Event Date": "2026-11-25",
-    "Issued Date": null,
+    "Issued Date": "2026-12-10",
     "Badge": "Build an AI-Ready Data Foundation with Snowflake",
     "Archived": true
   },
@@ -1131,9 +1137,9 @@
   {
     "Event Name": "Bay Area (12/3/2026)",
     "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-bay-area-1203&t=e3ade76f9cbc2002c779ad7ca6ee8ceef42f87c8d5727f8d9f15eda2c699c613",
-    "Badges issued": false,
+    "Badges issued": true,
     "Event Date": "2026-12-03",
-    "Issued Date": null,
+    "Issued Date": "2026-12-10",
     "Badge": "Build an AI-Ready Data Foundation with Snowflake",
     "Archived": true
   },
@@ -1180,6 +1186,51 @@
     "Event Date": "2026-12-05",
     "Issued Date": null,
     "Badge": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": true
+  },
+  {
+    "Event Name": "Toronto (12/8/2026)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-toronto-1208&t=f0bb312f06eb69aca5bcc1dfbf05deea367fbb081c670fedfc965e3fac0a9607",
+    "Badges issued": false,
+    "Event Date": "2026-12-08",
+    "Issued Date": null,
+    "Badge": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": true
+  },
+  {
+    "Event Name": "Chicago (12/9/2026)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-chicago-1209&t=63005df85b55204c223c76643b8cd1f59b4f5de7d149a228a7034f16a74eb3fe",
+    "Badges issued": false,
+    "Event Date": "2026-12-09",
+    "Issued Date": null,
+    "Badge": "From Messy Data to Instant Answers with Snowflake CoCo and CoWork",
+    "Archived": true
+  },
+  {
+    "Event Name": "Helsinki (12/9/2026)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=eu-central-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-helsinki-1209&t=63005df85b55204c223c76643b8cd1f59b4f5de7d149a228a7034f16a74eb3fe",
+    "Badges issued": true,
+    "Event Date": "2026-12-09",
+    "Issued Date": "2026-12-10",
+    "Badge": "Build an AI-Ready Data Foundation with Snowflake",
+    "Archived": true
+  },
+  {
+    "Event Name": "Hamilton (12/9/2026)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=ap-northeast-1&utm_source=workshop&utm_campaign=northstar-2026&utm_content=hamilton-1209&t=8ec67d9f6a604a18e8603e748ebce5869f759e52c1a27b7233ab31377cf7cd08",
+    "Badges issued": false,
+    "Event Date": "2026-12-09",
+    "Issued Date": null,
+    "Badge": "Data Ingestion, Transformation, and Delivery with Snowflake CoCo",
+    "Archived": true
+  },
+  {
+    "Event Name": "Montreal (12/10/2026)",
+    "Final URL": "https://signup.snowflake.com/?trial=student&cloud=aws&region=us-east-2&utm_source=workshop&utm_campaign=northstar-2026&utm_content=exp-montreal-1210&t=6b1da28db352725a812e00b24d8729203b6b0ffeff8bc9384675a936a5e7f95a",
+    "Badges issued": false,
+    "Event Date": "2026-12-10",
+    "Issued Date": null,
+    "Badge": "From Messy Data to Instant Answers with Snowflake CoCo and CoWork",
     "Archived": true
   }
 ]
